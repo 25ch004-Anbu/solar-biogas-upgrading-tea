@@ -1,0 +1,76 @@
+{
+  "project_id": "A-05",
+  "data_origin": "literature_parameterized_tea",
+  "sweep": [
+    {
+      "solar_share": 0.0,
+      "exergy_eff_pct": 91.94014124925238,
+      "LCOB_USD_MWh": 13.582113195158863,
+      "LCOB_USD_kg": 0.18865555228075662,
+      "CAPEX_USD": 1400000.0
+    },
+    {
+      "solar_share": 0.1,
+      "exergy_eff_pct": 91.94014124925238,
+      "LCOB_USD_MWh": 13.293446208995165,
+      "LCOB_USD_kg": 0.18464596784294288,
+      "CAPEX_USD": 1427300.0
+    },
+    {
+      "solar_share": 0.2,
+      "exergy_eff_pct": 91.94014124925238,
+      "LCOB_USD_MWh": 13.004779222831464,
+      "LCOB_USD_kg": 0.18063638340512903,
+      "CAPEX_USD": 1454600.0
+    },
+    {
+      "solar_share": 0.30000000000000004,
+      "exergy_eff_pct": 91.94014124925238,
+      "LCOB_USD_MWh": 12.716112236667765,
+      "LCOB_USD_kg": 0.17662679896731526,
+      "CAPEX_USD": 1481900.0
+    },
+    {
+      "solar_share": 0.4,
+      "exergy_eff_pct": 91.94014124925238,
+      "LCOB_USD_MWh": 12.427445250504068,
+      "LCOB_USD_kg": 0.1726172145295015,
+      "CAPEX_USD": 1509200.0
+    },
+    {
+      "solar_share": 0.5,
+      "exergy_eff_pct": 91.94014124925238,
+      "LCOB_USD_MWh": 12.138778264340367,
+      "LCOB_USD_kg": 0.1686076300916877,
+      "CAPEX_USD": 1536500.0
+    },
+    {
+      "solar_share": 0.6000000000000001,
+      "exergy_eff_pct": 91.94014124925238,
+      "LCOB_USD_MWh": 11.850111278176671,
+      "LCOB_USD_kg": 0.16459804565387398,
+      "CAPEX_USD": 1563800.0
+    },
+    {
+      "solar_share": 0.7000000000000001,
+      "exergy_eff_pct": 91.94014124925238,
+      "LCOB_USD_MWh": 11.56144429201297,
+      "LCOB_USD_kg": 0.16058846121606016,
+      "CAPEX_USD": 1591100.0
+    },
+    {
+      "solar_share": 0.8,
+      "exergy_eff_pct": 91.94014124925238,
+      "LCOB_USD_MWh": 11.27277730584927,
+      "LCOB_USD_kg": 0.1565788767782464,
+      "CAPEX_USD": 1618400.0
+    },
+    {
+      "solar_share": 0.9,
+      "exergy_eff_pct": 91.94014124925238,
+      "LCOB_USD_MWh": 10.984110319685572,
+      "LCOB_USD_kg": 0.1525692923404326,
+      "CAPEX_USD": 1645700.0
+    }
+  ]
+}

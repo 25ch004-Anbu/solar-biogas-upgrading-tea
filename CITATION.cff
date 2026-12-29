@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this Chemical Engineering software, please cite it as below."
+title: "A-05: Techno-Economic & Exergy Optimization of Solar-Assisted Biogas Upgrading Plant"
+authors:
+  - family-names: "Anbuselvan"
+    alias: "25ch004-Anbu"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: "MIT"
+repository-code: "https://github.com/25ch004-Anbu/solar-biogas-upgrading-tea"
